@@ -1,0 +1,43 @@
+{
+  "canonical_prompt_wording_disjoint": true,
+  "families": [
+    "tabular",
+    "math_statistics",
+    "sql_queryir",
+    "cross_source_relations",
+    "gis_crs",
+    "gtfs_calendar",
+    "ifc_properties",
+    "dates_units",
+    "contradictions",
+    "tool_selection",
+    "evidence_locators",
+    "insufficient_information",
+    "invalid_plan_repair"
+  ],
+  "family_count": 13,
+  "family_coverage": "all 13 families occur in each split; no family-held-out evaluation is claimed",
+  "schema_version": "apex-science-curriculum/v4",
+  "seed": 73129,
+  "sha256": {
+    "curriculum.py": "139956a7c92a827573efd1ca3fad8e94a09b75fa524755ed76b7e74ea039fd4c",
+    "evaluation.json": "7c06283245b95ea6db2a9668f3a1f5508dda3940d89b6a42654c09ab60b5f1ba",
+    "train.json": "9d97d9d62ba03403596ba01bb7ad18a29a17622100abdef78719b72e3870a971",
+    "validation.json": "c4f55429637c5204282271cc0c3139f717cb940ab7790a91d4fc77aeb0718f74"
+  },
+  "splits": {
+    "evaluation": {
+      "rows": 130,
+      "template_count": 13
+    },
+    "train": {
+      "rows": 1000,
+      "template_count": 13
+    },
+    "validation": {
+      "rows": 130,
+      "template_count": 13
+    }
+  },
+  "template_definition": "family-scoped normalized prompt wording with fixture JSON removed; family and operation recur across splits"
+}
